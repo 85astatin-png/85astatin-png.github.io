@@ -1,0 +1,25 @@
+# Pocket Survivor: Bullet Heaven
+
+> Free bullet heaven roguelite for iPhone and Android. One-thumb controls, 12 evolving weapons, 5 heroes, 5 realms with bosses and runs of about 15 minutes.
+
+Made by Yunker Studio.
+
+- App Store: https://apps.apple.com/app/id6799067444
+- Google Play: https://play.google.com/store/apps/details?id=com.kerem.pocketsurvivor
+
+## Questions
+
+### What is Pocket Survivor?
+Pocket Survivor is a free bullet heaven roguelite. You move with one thumb, your weapons aim and fire on their own, and you try to outlast the horde.
+
+### Which phones does it run on?
+iPhone and iPad with iOS 14 or later, and Android phones through Google Play.
+
+### How long is a run?
+About 15 minutes. A giant Stage Ruler arrives at minute 15. Beat it to open the next realm, or keep going in Endless Mode.
+
+### How do weapons evolve?
+Every weapon you pick keeps firing at the same time. Level one to its maximum while you hold the right passive and it evolves into a super weapon.
+
+### Is it free?
+Yes, the download is free. The game shows ads and has optional in-app purchases.
